@@ -79,7 +79,6 @@ Cada actualización va firmada digitalmente: el editor solo instala las que publ
 ## 💻 Requisitos
 
 - Windows 10 u 11 de 64 bits.
-- 4 GB de RAM (8 GB recomendados para vídeos 4K).
 - Internet solo para la música y las actualizaciones. Todo lo demás funciona sin conexión.
 
 ## 🙏 Créditos
